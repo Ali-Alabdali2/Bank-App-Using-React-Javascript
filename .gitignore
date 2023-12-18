@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# Scripts
+U.py
+
+# System/Lock files
+yarn.lock
+package-lock.json
+
+# Local env files
+.env
+.env.local
